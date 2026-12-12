@@ -3,3 +3,10 @@ tiger
 cheeta
 monkey
 
+======== birds ========
+
+sparrow
+peacock
+parrot
+penguin
+
