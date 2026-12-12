@@ -15,3 +15,5 @@ dog
 cat
 rat
 snake
+=======
+>>>>>>> parent of 72644a8 (added birds to file1)
